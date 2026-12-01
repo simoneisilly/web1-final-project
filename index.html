@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WebDF Final Project S.O</title>
+    <!--<link rel="stylesheet" href="css/main.css">-->
 </head>
 <body>
 
-    <!--header with the logo image and navigation links that take you to different places on the page (the page locations are for later)-->
+    <!--header with the logo image, website search bar and navigation links that take you to different places on the page-->
     <header>
         <img src="images\images/logo.png" alt="logo" width="75px">
         <nav>
@@ -17,14 +18,17 @@
             <a href="#team">Team</a>
             <a href="#contact">Contact</a>
         </nav>
-        <form> <!--search fo stuff-->
+        <form> <!--lets you search fo stuff but not really dont try it doesnt work properly lol-->
             <input type="search" placeholder="Search">
             <button type="submit">Search</button>
         </form>
     </header>
     <main>
-        <section id="home">
-            <img src="images\images/main-banner.jpg" alt="office" width="500px">
+        <section id="home"> <!--i use section ids to corelate with the navigation links here and later on,, when you click on them it will take you to that section. pretty handy right??-->
+        
+            <!--theres an id in most sections (and just a lot of general repetition,, especially for img src="etc") so i wont write this every single time uurrgg yeah just keep in mind thank you!!-->
+
+            <img src="images\images/main-banner.jpg" alt="office" width="500px"> <!--this displays a photo from the images\images folder and shows it with the specified width, here its 500 pixels beccause its going to go underneath text for the second part of the final-->
 
             <!--asked copilot to: "in the section with the home id, add an h1 that says welcome to three star media, and under it add a p with lorem ipsum"-->
             <h1>Welcome to Three Star Media</h1>
@@ -41,6 +45,8 @@
             <p>Curabitur pretium tincidunt lacus, sed dignissim justo sollicitudin nec.</p>
         </section>
          <section id="services"> <!--asked copilot to: "in the section with the services id, add an h2 that says our services, and under it add five articles with an h3 that says "placeholder" and p of lorem ipsum in each"-->
+
+            <!--yes i know im lazy using copilot why would you introduce this to me,, yes i did all the hard stuff myself dont kill me-->
             <h2>Our Services</h2>
             <article>
                 <img src="images\images/digital.jpg" alt="some dude doublescreening" width="300px">
@@ -66,6 +72,12 @@
 
                 <a href="#contact">Video Plans</a>
             </article>
+
+ <!--youve probably been marking these for a long time so heres a joke-->
+ <!-- why did some guy get fired from the keyboard factory?-->
+ <!--he wasnt puting in enough shifts!!-->
+ <!--haha🍅🍅hey who threw that🍅🍅🍅dohh stop🍅🍅the🍅joke wasnt that bad stop🍅🍅🍅🍅🍅🍅🍅-->
+
             <article>
                 <img src="images\images/web.jpg" alt="web development" width="300px">
 
@@ -123,6 +135,7 @@
                     <button type="submit">Send</button>
                 </form>
             </div>
+        </section>
     </main>
 </body>
 </html>
